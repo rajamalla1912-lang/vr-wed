@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rajamalla1912-lang.github.io/vr-wed/sitemap.xml
